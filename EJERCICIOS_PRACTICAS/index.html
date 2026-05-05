@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Héctor Castro Delgado</h1>
+</header>
+
+<main>
+
+    <section>
+        <h2>Estudios</h2>
+        <ul>
+            <li>Educación Secundaria Obligatoria. I.E.S Máximo Laguna</li>
+            <li>FP Grado Medio SMR. I.E.S Gregorio Prieto</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Deporte</li>
+            <li>Videojuegos</li>
+            <li>Películas y series</li>
+            <li>Informática</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Formulario de contacto</h2>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Datos personales</legend>
+
+                <label for="name">Nombre:</label><br>
+                <input type="text" id="name" name="nombre" required><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="edad">Edad:</label><br>
+                <input type="number" id="edad" name="edad"><br>
+
+                <label for="direccion">Dirección:</label><br>
+                <input type="text" id="direccion" name="direccion"><br>
+
+                <label for="poblacion">Población:</label><br>
+                <input list="listaPoblacion" id="poblacion" name="poblacion">
+                <datalist id="listaPoblacion">
+                    <option value="Torrenueva">
+                    <option value="Valdepeñas">
+                    <option value="Castellar">
+                </datalist><br>
+
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+
+            </fieldset>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>2026 Héctor Castro</p>
+</footer>
+</body>
+</html>
