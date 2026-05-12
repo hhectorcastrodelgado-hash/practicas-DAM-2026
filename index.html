@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Héctor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>Héctor Castro Delgado</h1>
+
+        <nav>
+            <ul class="menu">
+
+                <li><a href="#estudios">Estudios</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- ESTUDIOS -->
+
+        <section id="estudios">
+
+            <h2>Estudios</h2>
+
+            <ul>
+                <li>Educación Secundaria Obligatoria - I.E.S Máximo Laguna</li>
+                <li>FP Grado Medio Sistemas Microinformáticos y Redes - I.E.S Gregorio Prieto</li>
+            </ul>
+
+        </section>
+
+        <!-- HOBBIES -->
+
+        <section id="hobbies">
+
+            <h2>Hobbies</h2>
+
+            <ul>
+                <li>Deporte</li>
+                <li>Videojuegos</li>
+                <li>Películas y series</li>
+                <li>Informática</li>
+            </ul>
+
+        </section>
+
+        <!-- PROYECTOS -->
+
+        <section id="proyectos">
+
+            <h2>Proyectos futuros</h2>
+
+            <div class="contenedor-proyectos">
+
+                <article class="tarjeta">
+
+                    <h3>Página web gaming</h3>
+
+                    <p>
+                        Crear una web sobre noticias, análisis y novedades del mundo gaming.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <h3>Servidor Linux</h3>
+
+                    <p>
+                        Montar un servidor Linux para almacenamiento y copias de seguridad.
+                    </p>
+
+                </article>
+
+                <article class="tarjeta">
+
+                    <h3>Aplicación de tareas</h3>
+
+                    <p>
+                        Desarrollar una aplicación para organizar tareas y estudios.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO -->
+
+        <section id="contacto">
+
+            <h2>Formulario de contacto</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Datos personales</legend>
+
+                    <label for="nombre">Nombre:</label>
+
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="email">Correo electrónico:</label>
+
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="direccion">Dirección:</label>
+
+                    <input type="text" id="direccion" name="direccion">
+
+                    <label for="poblacion">Población:</label>
+
+                    <input list="listaPoblacion" id="poblacion" name="poblacion">
+
+                    <datalist id="listaPoblacion">
+
+                        <option value="Torrenueva">
+                        <option value="Valdepeñas">
+                        <option value="Castellar">
+
+                    </datalist>
+
+                    <label for="mensaje">Mensaje:</label>
+
+                    <textarea id="mensaje" name="mensaje"></textarea>
+
+                    <div class="botones">
+
+                        <input type="submit" value="Enviar">
+
+                        <input type="reset" value="Borrar">
+
+                    </div>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2025 Héctor Castro Delgado</p>
+
+        <div class="redes">
+
+            <a href="#">GitHub</a>
+
+            <a href="#">Instagram</a>
+
+            <a href="#">X</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
